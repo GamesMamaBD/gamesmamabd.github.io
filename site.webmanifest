@@ -1,0 +1,28 @@
+{
+  "name": "গেমস মামা BD | আমাদের সব গেম",
+  "short_name": "গেমস মামা BD",
+  "description": "বাংলাদেশি গেম স্টুডিও গেমস মামা BD—সিমুলেশন, শুটিং, অ্যাকশন, রেসিং, গল্প ও ধাঁধাসহ সব ফ্রি অ্যান্ড্রয়েড গেম এক ঠিকানায়।",
+  "start_url": "https://gamesmamabd.github.io/com/",
+  "scope": "https://gamesmamabd.github.io/com/",
+  "display": "standalone",
+  "background_color": "#243361",
+  "theme_color": "#243361",
+  "lang": "bn-BD",
+  "icons": [
+    {
+      "src": "https://gamesmamabd.github.io/com/favicon-48.png",
+      "sizes": "48x48",
+      "type": "image/png"
+    },
+    {
+      "src": "https://gamesmamabd.github.io/com/favicon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "https://gamesmamabd.github.io/com/logo.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
