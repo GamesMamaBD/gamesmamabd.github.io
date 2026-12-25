@@ -16,15 +16,15 @@
 <meta name="language" content="Bengali">
 <meta name="geo.region" content="BD">
 <meta name="geo.country" content="BD">
-<link rel="canonical" href="https://gamesmamabd.github.io/com/games/hari-bhanga-utsob.html">
-<link rel="icon" type="image/png" sizes="192x192" href="../hari-bhanga-utsob-icon.png">
-<link rel="apple-touch-icon" sizes="180x180" href="../hari-bhanga-utsob-icon.png">
+<link rel="canonical" href="https://gamesmamabd.github.io/com/hari-bhanga-utsob.html">
+<link rel="icon" type="image/png" sizes="192x192" href="hari-bhanga-utsob-icon.png">
+<link rel="apple-touch-icon" sizes="180x180" href="hari-bhanga-utsob-icon.png">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="bn_BD">
 <meta property="og:site_name" content="গেমস মামা BD">
 <meta property="og:title" content="হাঁড়ি ভাঙা উৎসব — ফ্রি ৩ডি বাংলা ওয়েব গেম | গেমস মামা BD">
 <meta property="og:description" content="কোনো APK ছাড়াই সরাসরি ব্রাউজারে খেলুন! মাটির হাঁড়ি ভাঙো, কালো বোমা এড়াও, জিলাপি কুড়াও আর নেচে পয়েন্ট বাড়াও।">
-<meta property="og:url" content="https://gamesmamabd.github.io/com/games/hari-bhanga-utsob.html">
+<meta property="og:url" content="https://gamesmamabd.github.io/com/hari-bhanga-utsob.html">
 <meta property="og:image" content="https://gamesmamabd.github.io/com/hari-bhanga-utsob-og.jpg">
 <meta property="og:image:secure_url" content="https://gamesmamabd.github.io/com/hari-bhanga-utsob-og.jpg">
 <meta property="og:image:type" content="image/jpeg">
@@ -42,12 +42,12 @@
   "@graph": [
     {
       "@type": "VideoGame",
-      "@id": "https://gamesmamabd.github.io/com/games/hari-bhanga-utsob.html#game",
+      "@id": "https://gamesmamabd.github.io/com/hari-bhanga-utsob.html#game",
       "name": "হাঁড়ি ভাঙা উৎসব",
       "alternateName": ["Hari Bhanga Utsob", "Hari Bhanga Game"],
       "description": "মাটির হাঁড়ি ভাঙো, কালো বোমা এড়াও, জিলাপি কুড়াও আর সাহস থাকলে নেচে পয়েন্ট বাড়াও—গেমস মামা BD-এর ফ্রি ৩ডি বাংলা ব্রাউজার গেম।",
       "genre": ["Arcade", "3D", "Casual"],
-      "url": "https://gamesmamabd.github.io/com/games/hari-bhanga-utsob.html",
+      "url": "https://gamesmamabd.github.io/com/hari-bhanga-utsob.html",
       "image": "https://gamesmamabd.github.io/com/hari-bhanga-utsob-og.jpg",
       "thumbnailUrl": "https://gamesmamabd.github.io/com/hari-bhanga-utsob-logo.jpg",
       "applicationCategory": "GameApplication",
@@ -75,7 +75,7 @@
     },
     {
       "@type": "BreadcrumbList",
-      "@id": "https://gamesmamabd.github.io/com/games/hari-bhanga-utsob.html#breadcrumb",
+      "@id": "https://gamesmamabd.github.io/com/hari-bhanga-utsob.html#breadcrumb",
       "itemListElement": [
         {
           "@type": "ListItem",
@@ -93,7 +93,7 @@
           "@type": "ListItem",
           "position": 3,
           "name": "হাঁড়ি ভাঙা উৎসব",
-          "item": "https://gamesmamabd.github.io/com/games/hari-bhanga-utsob.html"
+          "item": "https://gamesmamabd.github.io/com/hari-bhanga-utsob.html"
         }
       ]
     }
@@ -4773,7 +4773,7 @@ $('go').onclick=async()=>{
 $('pause').onclick=()=>setPause(!paused);
 $('resume').onclick=()=>setPause(false);
 $('restart-p').onclick=()=>reset();
-const exitToSite=()=>{if(window.parent!==window){window.parent.postMessage({type:'exitGame'},'*')}else if(history.length>1&&document.referrer&&document.referrer.indexOf(location.origin)===0){history.back()}else{location.href='../index.html'}};
+const exitToSite=()=>{if(window.parent!==window){window.parent.postMessage({type:'exitGame'},'*')}else if(history.length>1&&document.referrer&&document.referrer.indexOf(location.origin)===0){history.back()}else{location.href='index.html'}};
 $('menu-back').onclick=exitToSite;
 $('exit-game').onclick=exitToSite;
 if($('hud-exit'))$('hud-exit').onclick=exitToSite;
