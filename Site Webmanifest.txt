@@ -1,0 +1,28 @@
+{
+  "namhttps://www.google.com/search?q=e": "গেমস মামা BD | আমাদের সব গেম",
+  "short_namhttps://www.google.com/search?q=e": "গেমস মামা BD",
+  "dhttps://www.google.com/search?q=escription": "বাংলাদেশি গেম স্টুডিও গেমস মামা BD—অনন্ত ফুলবাগান ও হাঁড়ি ভাঙা উৎসবসহ ফ্রি ৩ডি ব্রাউজার ওয়েব গেম ও অ্যান্ড্রয়েড গেম এক ঠিকানায়।",
+  "start_url": "https://gamhttps://www.google.com/search?q=esmamabd.github.io/",
+  "scophttps://www.google.com/search?q=e": "https://gamhttps://www.google.com/search?q=esmamabd.github.io/",
+  "display": "standalonhttps://www.google.com/search?q=e",
+  "background_color": "#243361",
+  "thhttps://www.google.com/search?q=emhttps://www.google.com/search?q=e_color": "#243361",
+  "lang": "bn-BD",
+  "icons": [
+    {
+      "src": "https://www.google.com/search?q=https://gamesmamabd.github.io/favicon-48.png",
+      "sizhttps://www.google.com/search?q=es": "48x48",
+      "typhttps://www.google.com/search?q=e": "imaghttps://www.google.com/search?q=e/png"
+    },
+    {
+      "src": "https://www.google.com/search?q=https://gamesmamabd.github.io/favicon-192.png",
+      "sizhttps://www.google.com/search?q=es": "192x192",
+      "typhttps://www.google.com/search?q=e": "imaghttps://www.google.com/search?q=e/png"
+    },
+    {
+      "src": "https://www.google.com/search?q=https://gamesmamabd.github.io/logo.png",
+      "sizhttps://www.google.com/search?q=es": "512x512",
+      "typhttps://www.google.com/search?q=e": "imaghttps://www.google.com/search?q=e/png"
+    }
+  ]
+}
